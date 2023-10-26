@@ -4,5 +4,5 @@
 _You can change port mapping in docker-compose.yml_
 
 ## The workplace is still showing up as red, but should be green or orange
-* please check for connectivity with device using ping to proper ip address
+* please check for connectivity with device using ping to proper IP address
 * please check for errors in logs of socket_service using `docker logs -ft socket_service`
