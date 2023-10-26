@@ -28,3 +28,5 @@ f2cda2bd38d6   socket_service      0.00%     16.56MiB / 7.667GiB   0.21%     437
 4c1600da24b7   tools_adminer       0.01%     7.348MiB / 7.667GiB   0.09%     1.81kB / 0B       0B / 0B           1
 ```
 * open up your web browser and open [http://localhost/](http://localhost/)
+
+> The system came with one predefined workplace and device as default
