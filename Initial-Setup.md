@@ -5,8 +5,8 @@ The system is installed with one predefined workplace and device as default.
 * in the left menu choose settings and select first option
 * optionally change the language and save
 * again, choose settings and select devices
-  * change the name of the default device, change the settings of the ports and save
+  * change the name of the default device, change the settings and save
 * again, choose settings and select workplaces
-  * change the name of the default workplace, change the settings of the workplace and save
+  * change the name of the default workplace, change the settings and save
 
 
