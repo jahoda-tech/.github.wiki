@@ -29,4 +29,4 @@ f2cda2bd38d6   socket_service      0.00%     16.56MiB / 7.667GiB   0.21%     437
 ```
 * open up your web browser and open [http://localhost/](http://localhost/)
 
-> The system is installed with one predefined workplace and device as default
+> The system is installed with one predefined workplace and device as default.
