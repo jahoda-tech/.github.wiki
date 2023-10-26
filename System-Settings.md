@@ -1,13 +1,11 @@
 These options show up, according to your user role.
 
-1. General description
-2. Screenshot
-3. Concerete settings explained
-
 ## User Profile
 ## Alarms
-This option is showing a list of user created alarms.
-Alarm is an event triggered by SQL command 
+* Left menu shows already created alarms
+* To create a new alarm, press blue **+** button
+  * Setup your alarm properly
+  * Example of sql command (more than 4 workplaces are offline): `select (select count(id) from state_records where id in (select distinct max(id) as id from state_records group by workplace_id) and state_id=3)>4 as result`
 ## Bookmarks
 ## Breakdowns
 ## Checklists
