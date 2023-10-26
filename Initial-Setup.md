@@ -5,5 +5,5 @@ The system is installed with one predefined workplace and device as default.
 * in the left menu choose settings and select first option
 * optionally change the language and save
 * again, choose settings and select devices
- * dsdds
+  * dsdds
 
