@@ -1,4 +1,6 @@
 # Installation
+
+## Server
 * obtain docker-compose.yml file from your provider
 * create directory xmost and save that file here
 * navigate into this directory and run `docker compose up -d`
@@ -30,3 +32,7 @@ f2cda2bd38d6   socket_service      0.00%     16.56MiB / 7.667GiB   0.21%     437
 * open up your web browser and open [http://localhost/](http://localhost/)
 
 > The system is installed with one predefined workplace and device as default.
+
+
+## Devices
+* install devices, plug in network cable and check connectivity using ping, the device should respond
