@@ -4,7 +4,7 @@ These options show up, according to your user role.
 ## Alarms
 * Left menu shows already created alarms
 * To create a new alarm, press blue **+** button
-  * Setup your alarm properly
+  * Setup your alarm name and sql command properly
   * If you want to send an email message, insert email addresses into Recipients and use ; as separator
   * If you want to send a specific url with this email, insert this url into Url
   * If you want to send a team message, insert your MS Teams webhook into Microsoft Teams
