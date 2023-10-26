@@ -27,3 +27,4 @@ f2cda2bd38d6   socket_service      0.00%     16.56MiB / 7.667GiB   0.21%     437
 03c6b604dced   database            0.03%     173.3MiB / 7.667GiB   2.21%     8.34MB / 21.2MB   19.9MB / 42.7MB   11
 4c1600da24b7   tools_adminer       0.01%     7.348MiB / 7.667GiB   0.09%     1.81kB / 0B       0B / 0B           1
 ```
+* open up your web browser and open `http://localhost/`
