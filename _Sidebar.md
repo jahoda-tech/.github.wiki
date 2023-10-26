@@ -1,5 +1,6 @@
 * [Home](https://github.com/jahoda-tech/.github/wiki)
 * [Installation](https://github.com/jahoda-tech/.github/wiki/Installation)
 * [Initial Setup](https://github.com/jahoda-tech/.github/wiki/Initial-Setup)
+* [What is ...?](https://github.com/jahoda-tech/.github/wiki/What-is-...-%3F)
 * [System Settings](https://github.com/jahoda-tech/.github/wiki/System-Settings)
 * [Troubleshootings](https://github.com/jahoda-tech/.github/wiki/Troubleshootings)
