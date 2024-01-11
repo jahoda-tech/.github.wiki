@@ -11,7 +11,7 @@
 
 
 # Rules
-1. Creaste a new directory at https://github.com/jahoda-tech/markdowns/tree/main
+1. Create a new directory at https://github.com/jahoda-tech/markdowns/tree/main
 2. Create  REQUIREMENTS.md with all the data from customer, if requirements are changing, change the file
 3. Create DESCRIPTION.md with all the data necessary to create what customer wants
 4. Add link to requirements and analysis to this page
