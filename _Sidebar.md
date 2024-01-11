@@ -4,3 +4,4 @@
 * [What is ...?](https://github.com/jahoda-tech/.github/wiki/What-is-...-%3F)
 * [System Settings](https://github.com/jahoda-tech/.github/wiki/System-Settings)
 * [Troubleshootings](https://github.com/jahoda-tech/.github/wiki/Troubleshootings)
+* [Analysis](https://github.com/jahoda-tech/.github/wiki/Analysis)
