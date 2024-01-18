@@ -1,8 +1,7 @@
+# Testing the software average estimation is 20 working days.
 
-<br>
-> Testing the software average estimation is 20 working days.
-<br>
-<br>
+***
+
 # INTERNAL TESTING (estimation 2 days)
 
 Initial state: software is done, according to analysis
@@ -37,4 +36,3 @@ End result: Customer see everything is working and see the end result on xmost w
 4. All errors are solved, all new requirements are saved in myWac and will be solved in new project
 
 End result: Signed document from customer that software is OK
-
