@@ -11,12 +11,32 @@
 [ANALYZA](https://github.com/jahoda-tech/markdowns/blob/main/pokart/description.MD) <br>
 [HARDWARE](https://github.com/jahoda-tech/markdowns/blob/main/pokart/description.MD) <br>
 
+***
 
-# Rules
+
+# ANALYSIS DESCRIPTION
+
+1. Customer has to confirm emailed basic requirements
+
+End result: basic requirements are confirmed by customer, but written down by us
+
+# ANALYSIS PREPARATION
+
 1. Create a new directory at https://github.com/jahoda-tech/markdowns/tree/main
 2. Create  REQUIREMENTS.md with all the data from customer, if requirements are changing, change the file
 3. Create DESCRIPTION.md with all the data necessary to create what customer wants
-4. Create HARDWARE with all the data necessary information about hardware
+4. Create HARDWARE.md with all the data necessary information about hardware
 5. Add link to requirements and analysis to this page
 6. When creating customer terminal design, use Figma, terminal resolution 1920*1080, Akzentica font, use percentages
-7. All documents will be exported to PDF and saved to Mywac
+
+End result: technically is everything in place
+
+# ANALYSIS
+
+This is a feedback loop with the customer, until customer says so.
+
+1. Make/update the document, send to customer
+2. Wait for response
+a. if NOK, repeat
+b. if OK, print to PDF, save to myWac and let salesman sign the document
+
