@@ -37,6 +37,6 @@ This is a feedback loop with the customer, until customer says so.
 
 1. Make/update the document, send to customer
 2. Wait for response
-a. if NOK, repeat
-b. if OK, print to PDF, save to myWac and let salesman sign the document
+* NOK, repeat
+* if OK, print to PDF, save to myWac and let salesman sign the document
 
