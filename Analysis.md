@@ -37,6 +37,7 @@ This is a feedback loop with the customer, until customer says so.
 
 1. Make/update the document, send to customer
 2. Wait for response
-* NOK, repeat
+* if NOK, repeat
 * if OK, print to PDF, save to myWac and let salesman sign the document
 
+End result: PDF document (analysis) is signed from customer
