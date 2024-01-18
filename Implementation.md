@@ -24,7 +24,7 @@ End result: Customer has seen the software, the software is technically OK
 End result: Customer see everything is working and see the end result on xmost web
 
 
-# FINAL TEST
+# FINAL TESTING
 
 1. Customer choose three people who are routinely working with the software
 2. Those people are using suppport to report errors, problems and mistakes
