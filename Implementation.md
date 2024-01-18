@@ -1,3 +1,5 @@
+**Testing the software average estimattion is 20 working days.**<br>
+
 # INTERNAL TESTING (estimation 2 days)
 
 Initial state: software is done, according to analysis
