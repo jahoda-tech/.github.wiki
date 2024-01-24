@@ -41,6 +41,6 @@ EndSection
 
 ## Remote keyboard settings
 
-sudo nano /etc/default/keyboard
+`sudo nano /etc/default/keyboard`
 XKBLAYOUT=“us“ ==> XKBLAYOUT=“cz“
 ![image002](https://github.com/jahoda-tech/.github/assets/45359845/95116dae-1d0e-4729-8da3-7700a9b24d76)
