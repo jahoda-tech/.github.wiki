@@ -38,3 +38,9 @@ Section "Monitor"
     ModeLine "1920x1080" 148.50 1920 2448 2492 2640 1080 1084 1089 1125 +Hsync +Vsync
 EndSection
 ```
+
+## Remote keyboard settings
+
+sudo nano /etc/default/keyboard
+XKBLAYOUT=“us“ ==> XKBLAYOUT=“cz“
+![image002](https://github.com/jahoda-tech/.github/assets/45359845/95116dae-1d0e-4729-8da3-7700a9b24d76)
